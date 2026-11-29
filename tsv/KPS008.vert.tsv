@@ -198,8 +198,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 30-1	PKP039	30	1	metri	metri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 30-2	PKP039	30	2	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 30-3	PKP039	30	3	mare	mare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-30-4	PKP039	30	4	>da	da	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-30-5	PKP039	30	5	là<	là	_	_	_	_	_	linguistic	_	_	_	End=100.43	_	Fast=0-2(0)	_	_
+30-4	PKP039	30	4	>da	da	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+30-5	PKP039	30	5	là<	là	_	_	_	_	_	linguistic	_	_	_	End=100.43	_	Fast=0-2	_	_
 31-0	PKP040	31	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=100.73	_	_	_	_
 31-1	PKP040	31	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 31-2	PKP040	31	2	vedeva:	vedeva	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
@@ -1008,7 +1008,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 155-3	PKP041	155	3	((riferimento_alla_tv))	((riferimento_alla_tv))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=614.75	_	_	_	_
 156-0	PKP039	156	0	penso	penso	_	_	_	_	_	linguistic	_	_	_	Begin=615.76	_	_	_	_
 156-1	PKP039	156	1	firenze	firenze	_	_	_	_	_	linguistic	_	_	_	End=616.82	_	_	_	_
-157-0	PKP040	157	0	°<firenze>°	firenze	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=617.52|End=617.99	_	Slow=0-7(0)	_	_
+157-0	PKP040	157	0	°<firenze>°	firenze	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=617.52|End=617.99	_	Slow=0-7	_	_
 158-0	PKP040	158	0	vedi	vedi	_	_	_	_	_	linguistic	_	_	_	Begin=633.57	_	_	_	_
 158-1	PKP040	158	1	ve':	ve':	_	_	_	_	_	error	_	_	_	_	_	_	_	_
 158-2	PKP040	158	2	((riferimento_tv))	((riferimento_tv))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=634.29	_	_	_	_
@@ -1208,7 +1208,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 184-2	PKP040	184	2	luca	luca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 184-3	PKP040	184	3	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 184-4	PKP040	184	4	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-184-5	PKP040	184	5	spe<ttacolo>	spettacolo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=3-10(0)	_	_
+184-5	PKP040	184	5	spe<ttacolo>	spettacolo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=3-10	_	_
 184-6	PKP040	184	6	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 184-7	PKP040	184	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 184-8	PKP040	184	8	bello	bello	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -2386,8 +2386,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 351-7	PKP040	351	7	contributo	contributo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 351-8	PKP040	351	8	contro	contro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 351-9	PKP040	351	9	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-351-10	PKP040	351	10	>fake	fake	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-351-11	PKP040	351	11	poems<	poems	_	_	_	_	_	linguistic	_	_	_	End=1623.418	_	Fast=0-5(0)	_	_
+351-10	PKP040	351	10	>fake	fake	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+351-11	PKP040	351	11	poems<	poems	_	_	_	_	_	linguistic	_	_	_	End=1623.418	_	Fast=0-5	_	_
 352-0	PKP040	352	0	# mamma	mamma	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1631.372	_	_	_	_
 352-1	PKP040	352	1	mi	mi	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
 352-2	PKP040	352	2	faci	faci	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
@@ -2442,8 +2442,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 357-4	PKP040	357	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 357-5	PKP040	357	5	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 357-6	PKP040	357	6	apre	apre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-357-7	PKP040	357	7	>dieci	dieci	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-357-8	PKP040	357	8	subordinate<	subordinate	_	_	_	_	_	linguistic	_	_	_	End=1650.153	_	Fast=0-11(0)	_	_
+357-7	PKP040	357	7	>dieci	dieci	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+357-8	PKP040	357	8	subordinate<	subordinate	_	_	_	_	_	linguistic	_	_	_	End=1650.153	_	Fast=0-11	_	_
 358-0	PKP040	358	0	al	al	_	_	_	_	_	linguistic	_	_	_	Begin=1650.508	_	_	_	_
 358-1	PKP040	358	1	discorso	discorso	_	_	_	_	_	linguistic	_	_	_	End=1651.65	_	_	_	_
 359-0	PKP040	359	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1652.027	_	_	_	_
