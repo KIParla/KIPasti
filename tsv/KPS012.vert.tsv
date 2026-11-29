@@ -142,7 +142,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 25-9	PKP049	25	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 25-10	PKP049	25	10	sua	sua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 25-11	PKP049	25	11	sazietà	sazietà	_	_	_	_	_	linguistic	_	_	_	End=69.24	_	_	_	_
-26-0	PKP051	26	0	>menomale<	menomale	_	_	_	_	_	linguistic	_	_	_	Begin=69.841|End=70.776	_	Fast=0-8(0)	_	_
+26-0	PKP051	26	0	>menomale<	menomale	_	_	_	_	_	linguistic	_	_	_	Begin=69.841|End=70.776	_	Fast=0-8	_	_
 27-0	PKP049	27	0	°forse	forse	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=70.256	_	_	_	_
 27-1	PKP049	27	1	non	non	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 27-2	PKP049	27	2	xxxx°	xxxx	_	_	_	_	_	unknown	_	_	Volume=Low|Syllables=4	End=71.477	_	_	_	_
