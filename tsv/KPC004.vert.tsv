@@ -938,8 +938,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 149-0	PKP027	149	_	_	0	[beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=284.838	_	_	_	0-3(24)
 149-1	PKP027	149	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(24)
 149-2	PKP027	149	_	_	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(24)
-149-3	PKP027	149	_	_	3	bel]	bel	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(24)
-149-4	PKP027	149	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+149-3	PKP027	149	_	_	3	bel	bel	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(24)
+149-4	PKP027	149	_	_	4	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(24)
 149-5	PKP027	149	_	_	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 149-6	PKP027	149	_	_	6	bel	bel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 149-7	PKP027	149	_	_	7	film	film	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3096,8 +3096,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 489-1	PKP027	489	_	_	1	dolce	dolce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(97)
 489-2	PKP027	489	_	_	2	dormire]	dormire	_	_	_	_	_	linguistic	_	_	_	End=990.575	_	_	_	0-7(97)
 490-0	PKP028	490	_	_	0	[marzo	marzo	_	_	_	_	_	linguistic	_	_	_	Begin=989.377	_	_	_	0-5(97)
-490-1	PKP028	490	_	_	1	pazzere~]	pazzere~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-8(97)
-490-2	PKP028	490	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+490-1	PKP028	490	_	_	1	pazzere~	pazzere~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-8(97)
+490-2	PKP028	490	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(97)
 490-3	PKP028	490	_	_	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 490-4	PKP028	490	_	_	4	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 490-5	PKP028	490	_	_	5	marzo	marzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3629,8 +3629,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 582-0	PKP028	582	_	_	0	[°no::°	no	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=1205.044	1x2	_	_	0-2(114)
 582-1	PKP028	582	_	_	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(114)
 582-2	PKP028	582	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(114)
-582-3	PKP028	582	_	_	3	un]	un	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(114)
-582-4	PKP028	582	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+582-3	PKP028	582	_	_	3	un	un	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(114)
+582-4	PKP028	582	_	_	4	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(114)
 582-5	PKP028	582	_	_	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 582-6	PKP028	582	_	_	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 582-7	PKP028	582	_	_	7	musical	musical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
