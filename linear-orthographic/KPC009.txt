@@ -1688,7 +1688,7 @@ PKP090	no
 PKP088	sì
 PKP090	che vuol dire rispostina in che senso
 PKP088	un po' di provocazione
-PKP089	~azione sì
+PKP089	provocazione sì
 PKP090	io non è che l'ho provocato
 PKP088	no però
 PKP088	un po'
