@@ -587,7 +587,7 @@ PKP063	[mh c'ho sonno] s[ì]
 PKP068	[u]no è ale
 PKP067	A:H [ah st]o bambino è fan[tastico ((inspira)) a:h gianni x sto mo]nello allora (mo par[to])
 PKP068	[ale]
-PKP068	[è il monello che adesso ('st'anno) è passato in reparto]
+PKP068	[è il monello che adesso (st'anno) è passato in reparto]
 PKP063	[già] rido
 PKP067	[abbiamo fatto tipo 'na: gara de orien]teering vabbè >praticamente così<
 PKP068	[xxxx no però è carinissimo]
